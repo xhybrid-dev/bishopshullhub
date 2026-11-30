@@ -104,7 +104,7 @@ async function createCheckout(req, res) {
 
 function serveStatic(req, res) {
   let urlPath = decodeURIComponent(new URL(req.url, 'http://x').pathname);
-  if (urlPath === '/christmas2026') return send(res, 301, '', { Location: '/christmas2026/' });
+  if (urlPath === '/christmas2026' || urlPath === '/youthclub') return send(res, 301, '', { Location: urlPath + '/' });
   if (urlPath.endsWith('/')) urlPath += 'index.html';
   const file = path.normalize(path.join(PUBLIC, urlPath));
   if (!file.startsWith(PUBLIC + path.sep)) return send(res, 403, 'Forbidden');

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Youth Club at the Hub | Bishops Hull Hub</title>
+<meta name="description" content="Monthly Youth Club at Bishops Hull Hub for Years 6–10: friends, music, foosball and air hockey for just £1. Come along, or help us keep it running!">
+<meta property="og:title" content="Youth Club at the Hub | Bishops Hull Hub">
+<meta property="og:description" content="Years 6–10, just £1 entry. We need your help to keep this much-loved space for local young people going. Please share!">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap">
+<style>
+:root{--navy:#0a1647;--blue:#1d4ed8;--sky:#5cc8ff;--yellow:#ffd23f;--pink:#ff4f8b;--mint:#34e0b0;--paper:#fff;--ink:#0a1647}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:#0a1647}
+body{margin:0;min-height:100vh;font-family:'Fredoka',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--paper);line-height:1.55;overflow-x:hidden;
+  background:
+    radial-gradient(circle at 12% 8%,#2f6bff55 0,transparent 42%),
+    radial-gradient(circle at 90% 30%,#ff4f8b33 0,transparent 40%),
+    linear-gradient(160deg,#16329e 0,var(--navy) 62%,#060d2e 100%) fixed}
+/* decorative floating emoji */
+.float{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.float span{position:absolute;font-size:clamp(1.8rem,5vw,3.2rem);opacity:.22;animation:drift 9s ease-in-out infinite alternate}
+.float span:nth-child(1){top:6%;left:5%}
+.float span:nth-child(2){top:14%;right:7%;animation-delay:-2s}
+.float span:nth-child(3){top:48%;left:3%;animation-delay:-4s}
+.float span:nth-child(4){top:62%;right:4%;animation-delay:-6s}
+.float span:nth-child(5){bottom:6%;left:12%;animation-delay:-3s}
+.float span:nth-child(6){bottom:10%;right:14%;animation-delay:-5s}
+@keyframes drift{from{transform:translateY(0) rotate(-6deg)}to{transform:translateY(-18px) rotate(8deg)}}
+
+main{position:relative;z-index:1;max-width:860px;margin:0 auto;padding:clamp(28px,6vw,64px) 16px 24px}
+.hero{text-align:center}
+.eyebrow{display:inline-block;margin:0 0 14px;padding:6px 16px;border-radius:999px;background:#ffffff1f;border:2px solid #ffffff44;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem}
+h1{margin:0;font-size:clamp(2.8rem,10.5vw,6rem);line-height:.98;font-weight:700;letter-spacing:-.01em;text-shadow:0 4px 0 #0a164799}
+h1 .hl{display:block;color:var(--yellow);transform:rotate(-2deg);margin-top:6px}
+.chips{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.chips li{padding:10px 18px;border-radius:999px;font-weight:600;font-size:1.05rem;background:var(--paper);color:var(--ink);box-shadow:0 5px 0 #0a164766}
+.chips li:nth-child(1){background:var(--mint)}
+.chips li:nth-child(2){background:var(--yellow)}
+.chips li:nth-child(3){background:var(--sky)}
+
+.card{margin-top:26px;padding:clamp(20px,4vw,34px);border-radius:26px;background:var(--paper);color:var(--ink);box-shadow:0 16px 0 #0a164744,0 24px 60px #0008}
+.card p{margin:0 0 14px;font-size:clamp(1.05rem,2.6vw,1.25rem)}
+.card p:last-child{margin-bottom:0}
+.card .lead{font-size:clamp(1.15rem,3vw,1.4rem);font-weight:500}
+
+.help{margin-top:22px;padding:clamp(20px,4vw,30px);border-radius:26px;background:linear-gradient(135deg,#fff1b8,var(--yellow));color:var(--ink);border:4px solid var(--ink);box-shadow:0 8px 0 var(--ink)}
+.help h2{margin:0 0 8px;font-size:clamp(1.5rem,4.6vw,2.1rem);line-height:1.15;font-weight:700}
+.help p{margin:0;font-size:clamp(1.05rem,2.6vw,1.25rem);font-weight:500}
+
+.cta{margin-top:34px;text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:60px;padding:14px 34px;border-radius:999px;background:var(--pink);color:#fff;text-decoration:none;font-weight:700;font-size:clamp(1.15rem,3.6vw,1.5rem);box-shadow:0 7px 0 #a3194d,0 0 34px #ff4f8b88;transition:transform .12s,box-shadow .12s}
+.btn .lbl{text-wrap:balance;text-align:center}
+.btn:hover{transform:translateY(-2px);box-shadow:0 9px 0 #a3194d,0 0 40px #ff4f8bbb}
+.btn:active{transform:translateY(5px);box-shadow:0 2px 0 #a3194d}
+.btn:focus-visible{outline:4px solid var(--yellow);outline-offset:4px}
+.alt{margin:16px 0 0;font-size:1rem;color:#ffffffd9}
+.alt a{color:var(--yellow);font-weight:600;overflow-wrap:anywhere}
+.alt a:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:4px}
+
+.share{margin:36px auto 0;max-width:640px;text-align:center;font-size:clamp(1.1rem,2.8vw,1.3rem);font-weight:500}
+footer{position:relative;z-index:1;text-align:center;padding:10px 16px 48px;color:#ffffffb3;font-size:.95rem}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="float" aria-hidden="true"><span>⚽</span><span>🏒</span><span>🎵</span><span>🎮</span><span>🏒</span><span>⚽</span></div>
+
+<main>
+  <header class="hero">
+    <p class="eyebrow">Bishops Hull Hub</p>
+    <h1>Youth Club <span class="hl">at the Hub</span></h1>
+    <ul class="chips" aria-label="Youth Club at a glance">
+      <li>🎓 Years 6–10</li>
+      <li>💷 Just £1 entry</li>
+      <li>📅 Monthly</li>
+    </ul>
+  </header>
+
+  <section class="card" aria-label="About the Youth Club">
+    <p class="lead">For the past 4 years, our monthly Youth Club at the Hub has been a great spot for local young people in Years 6 to 10 to hang out with friends, listen to music, and play games like foosball and air hockey—all for just £1 entry! ⚽🏒</p>
+    <p>If you have a young person in Years 6–10 who hasn’t been along yet, come and check it out while it’s running and see what it’s all about!</p>
+  </section>
+
+  <section class="help" aria-labelledby="help-h">
+    <h2 id="help-h"><span aria-hidden="true">⚠️</span> We need your help!</h2>
+    <p>To keep it running we also need your help. If you’re free on the 3rd Saturday of the month and could team up with our organiser to keep it going for local kids, we’d love to hear from you.</p>
+  </section>
+
+  <div class="cta">
+    <a class="btn" href="mailto:claire.plumbly@hotmail.co.uk?subject=Youth%20Club%20at%20the%20Hub%20%E2%80%93%20interested%20in%20attending%20or%20helping"><span aria-hidden="true">✉️</span> <span class="lbl">Interested in attending or helping</span></a>
+    <p class="alt">Or email <a href="mailto:claire.plumbly@hotmail.co.uk?subject=Youth%20Club%20at%20the%20Hub%20%E2%80%93%20interested%20in%20attending%20or%20helping">claire.plumbly@hotmail.co.uk</a></p>
+  </div>
+
+  <p class="share">Please share with local parents, friends, and neighbours so we don’t lose a much-loved space for our young people! 🙏💙</p>
+</main>
+
+<footer>Bishops Hull Hub</footer>
+</body>
+</html>
