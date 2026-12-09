@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>100 Club | Bishops Hull Hub</title>
+<meta name="description" content="Join the Bishops Hull Hub 100 Club: just £2 a month enters you into our monthly draw, with 3 winners picked at random every month. Over 16s only. Supporting a Sensory Trail for our village.">
+<meta name="theme-color" content="#0b1d12">
+<meta property="og:title" content="Bishops Hull Hub 100 Club — £2 a month, 3 winners every month">
+<meta property="og:description" content="Join for just £2 a month and be entered into our monthly prize draw. Your support helps raise funds for a Sensory Trail in our village. Over 16s only.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<style>
+:root{
+  --gold:#ffd21f;--cream:#fff8dc;--green:#14532d;--deep:#0b2e18;--leaf:#7bc043;--mute:#b9cdbf;--stage:#0b1d12;
+  --sticker:0 4px 0 0 rgba(11,46,24,.92),0 8px 18px rgba(11,46,24,.18);
+  --sticker-sm:0 3px 0 0 rgba(11,46,24,.92),0 5px 12px rgba(11,46,24,.14);
+  --display:'Outfit',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+::selection{background:var(--gold);color:var(--deep)}
+body{margin:0;min-height:100vh;background:var(--stage);color:#fff;font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;line-height:1.5}
+h1,h2,h3,p,ol{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+
+.stage{max-width:1100px;margin:0 auto;padding:16px 12px 40px}
+@media(min-width:640px){.stage{padding:40px 24px 56px}}
+
+/* ---------- Banner card ---------- */
+.banner{position:relative;overflow:hidden;border-radius:28px;border:2px solid var(--deep);color:var(--deep);
+  box-shadow:0 14px 36px -8px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.12);
+  background-color:var(--cream);
+  background-image:radial-gradient(circle at 90% 8%,rgba(255,210,31,.6) 0,transparent 40%),radial-gradient(circle at 6% 96%,rgba(123,192,67,.4) 0,transparent 44%),radial-gradient(rgba(20,83,45,.09) 1.2px,transparent 1.2px);
+  background-size:100% 100%,100% 100%,20px 20px}
+
+.float{position:absolute;inset:0;overflow:hidden;pointer-events:none;user-select:none}
+.float span{position:absolute;opacity:.2;font-size:1.9rem;animation:floatA 5.5s ease-in-out infinite}
+.f1{top:56px;right:8%}
+.f2{bottom:90px;left:4%;animation-name:floatB;animation-duration:6.4s}
+.f3{top:46%;left:47%;font-size:1.6rem;opacity:.15;animation-duration:7.2s;animation-delay:.8s}
+.f4{bottom:40px;right:22%;opacity:.18;animation-name:floatB;animation-duration:5.8s;animation-delay:1.2s}
+@keyframes floatA{50%{transform:translateY(-12px) rotate(6deg)}}
+@keyframes floatB{50%{transform:translateY(10px) rotate(-7deg)}}
+@media(min-width:640px){.float span{font-size:2.3rem}}
+
+.story{position:relative;z-index:1;display:flex;gap:6px;padding:14px 16px 0}
+.story .bar{flex:1;height:4px;border-radius:99px;background:rgba(11,46,24,.2);overflow:hidden}
+.story .bar i{display:block;height:100%;border-radius:99px;background:var(--deep)}
+.story .bar:nth-child(1) i{width:100%}
+.story .bar:nth-child(2) i{width:50%;animation:fill 6s linear infinite}
+.story .bar:nth-child(3) i{width:0}
+@keyframes fill{from{width:0}to{width:100%}}
+@media(min-width:640px){.story{padding:16px 24px 0}}
+
+.inner{position:relative;z-index:1;padding:16px}
+@media(min-width:640px){.inner{padding:28px}}
+@media(min-width:1024px){.inner{padding:32px}}
+
+/* profile header */
+.profile{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}
+.who{display:flex;align-items:center;gap:12px}
+.avatar{flex:none;width:44px;height:44px;border-radius:50%;border:2px solid var(--deep);background:var(--deep);color:var(--gold);display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:.95rem;letter-spacing:.02em;box-shadow:var(--sticker-sm)}
+.who b{display:block;font-family:var(--display);font-weight:800;font-size:1rem;letter-spacing:-.01em;line-height:1.2}
+.who small{display:block;font-size:.8rem;font-weight:600;color:rgba(11,46,24,.78)}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:99px;border:2px solid var(--deep);background:#fff;font-size:.78rem;font-weight:800;box-shadow:var(--sticker-sm)}
+.pill.dark{background:var(--deep);color:var(--gold)}
+.pill .dot{width:8px;height:8px;border-radius:50%;background:var(--leaf);border:1px solid var(--deep)}
+
+/* layout */
+.bento{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.left,.right{display:flex;flex-direction:column;gap:20px;min-width:0}
+.right{gap:16px}
+@media(min-width:1024px){
+  .bento{grid-template-columns:repeat(12,minmax(0,1fr))}
+  .left{grid-column:span 7;justify-content:space-between}
+  .right{grid-column:span 5}
+}
+
+/* headline */
+h1{font-family:var(--display);font-weight:900;letter-spacing:-.025em;line-height:1.02;font-size:clamp(2.8rem,10vw,4.8rem);color:var(--deep)}
+h1 .tag{display:inline-block;margin-top:6px;padding:2px 14px 4px;border-radius:18px;border:2px solid var(--deep);background:var(--gold);transform:rotate(-1.5deg);box-shadow:var(--sticker-sm)}
+.lead{margin-top:14px;font-family:var(--display);font-weight:800;font-size:clamp(1.2rem,3.4vw,1.6rem);line-height:1.2;color:var(--green)}
+
+/* big fact stickers */
+.facts{display:flex;flex-wrap:wrap;gap:10px 12px}
+.fact{display:inline-flex;align-items:center;gap:8px;padding:8px 16px 8px 14px;border-radius:18px;border:2px solid var(--deep);background:#fff;color:var(--deep);box-shadow:var(--sticker);transform:rotate(var(--r,0deg));transition:transform .22s cubic-bezier(.34,1.56,.64,1)}
+.fact:hover{transform:translateY(-3px) scale(1.04)}
+.fact b{font-family:var(--display);font-weight:900;font-size:2rem;line-height:1;letter-spacing:-.02em}
+.fact span{font-size:.8rem;font-weight:800;line-height:1.15}
+.fact.gold{background:var(--gold)}
+.fact.leaf{background:var(--leaf)}
+@media(min-width:640px){.fact b{font-size:2.4rem}.fact span{font-size:.88rem}}
+
+/* dark glass caption */
+.caption{border-radius:16px;border:1px solid rgba(255,255,255,.15);padding:16px;color:#fff;background:rgba(11,46,24,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.vibe{display:inline-flex;align-items:center;gap:6px;margin-bottom:10px;padding:2px 10px;border-radius:99px;background:rgba(255,210,31,.16);color:var(--gold);font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.vibe::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.caption p{font-size:.95rem;font-weight:500;line-height:1.65}
+.caption strong{font-weight:800;color:var(--gold)}
+.caption p+p{margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.15);color:#e6efe8;font-size:.92rem}
+@media(min-width:640px){.caption{padding:20px}.caption p{font-size:1rem}}
+
+/* how it works card */
+.how{position:relative;overflow:hidden;border-radius:16px;border:2px solid var(--deep);background:#fff;padding:22px 16px 18px;box-shadow:var(--sticker)}
+.how::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:linear-gradient(90deg,var(--gold),var(--gold),var(--leaf))}
+.how h2{font-family:var(--display);font-weight:900;letter-spacing:-.01em;font-size:1.35rem;line-height:1.2;margin-bottom:14px}
+.steps{list-style:none;padding:0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:start}
+.steps .n{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:2px solid var(--deep);background:var(--gold);font-family:var(--display);font-weight:900;font-size:1rem;box-shadow:0 2px 0 var(--deep)}
+.steps h3{font-family:var(--display);font-weight:800;font-size:1.05rem;line-height:1.25}
+.steps p{margin-top:2px;font-size:.92rem;font-weight:500;line-height:1.55;color:#2b3a30}
+.steps strong{font-weight:800;color:var(--deep)}
+@media(min-width:640px){.how{padding:26px 22px 22px}.how h2{font-size:1.5rem}}
+
+/* CTA panel */
+.cta{border-radius:16px;border:2px solid var(--deep);background:var(--deep);color:#fff;padding:16px;box-shadow:var(--sticker)}
+.cta :focus-visible{outline-color:var(--gold)}
+.cta .lab{display:block;margin-bottom:12px;font-family:var(--display);font-size:1.25rem;font-weight:900;line-height:1.2;color:var(--gold)}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;padding:12px 20px;border-radius:99px;border:2px solid var(--gold);background:var(--gold);color:var(--deep);text-align:center;text-decoration:none;font-family:var(--display);font-weight:900;font-size:1.1rem;line-height:1.2;transition:transform .2s,background .2s,border-color .2s}
+.btn:hover{background:#fff;border-color:#fff;transform:translateY(-2px)}
+.btn:active{transform:none}
+.mailrow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 10px;margin-top:12px;padding:8px 8px 8px 16px;border-radius:24px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.1)}
+.mailrow div{flex:1 1 170px;min-width:0}
+.mailrow small{display:block;font-size:.66rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);line-height:1.2}
+.mail{display:inline-block;margin-top:2px;color:var(--gold);font-size:.85rem;font-weight:700;overflow-wrap:anywhere}
+.copy{flex:none;min-height:40px;padding:6px 16px;border:0;border-radius:99px;background:#fff;color:var(--deep);font:inherit;font-size:.82rem;font-weight:800;cursor:pointer;transition:background .15s,transform .15s}
+.copy:hover{background:var(--gold)}
+.copy:active{transform:scale(.95)}
+.share{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:44px;margin-top:8px;padding:10px 16px;border-radius:99px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff;font:inherit;font-size:.82rem;font-weight:800;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.share:hover{background:var(--leaf);border-color:var(--leaf);color:var(--deep)}
+@media(min-width:640px){.cta{padding:20px}}
+
+/* sensory trail */
+.trail{display:grid;gap:18px;align-items:center;margin-top:24px;padding:20px 18px;border-radius:20px;border:2px solid var(--deep);background:linear-gradient(135deg,#fff3a8,var(--gold));box-shadow:var(--sticker)}
+.trail .kick{display:inline-block;margin-bottom:8px;padding:2px 10px;border-radius:99px;background:var(--deep);color:var(--gold);font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.trail h2{font-family:var(--display);font-weight:900;letter-spacing:-.015em;font-size:clamp(1.5rem,4.6vw,2.2rem);line-height:1.1}
+.trail p{margin-top:8px;font-size:1rem;font-weight:600;line-height:1.55;color:var(--deep)}
+.signs{display:flex;justify-content:center;gap:clamp(14px,4vw,28px);padding-top:4px}
+.sign{display:flex;flex-direction:column;align-items:center}
+.sign i{display:grid;place-items:center;width:clamp(52px,14vw,68px);aspect-ratio:1;border-radius:50%;border:3px solid #fff;font-style:normal;font-size:clamp(1.5rem,5vw,2rem);box-shadow:0 3px 0 rgba(11,46,24,.55),0 6px 12px rgba(11,46,24,.25)}
+.sign::after{content:"";width:7px;height:30px;margin-top:-2px;border-radius:0 0 4px 4px;background:#7a4d22;box-shadow:inset -2px 0 0 rgba(0,0,0,.18)}
+.sign:nth-child(1) i{background:#9b4fd1}
+.sign:nth-child(2) i{background:#25a24a}
+.sign:nth-child(3) i{background:#1f86e3}
+.sign:nth-child(4) i{background:#4f9d2b}
+.sign:nth-child(even){transform:translateY(8px)}
+@media(min-width:760px){.trail{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);padding:26px 30px}}
+
+/* footer strip */
+.foot{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:12px;margin-top:20px;padding:14px 16px;border-radius:16px;border:2px solid rgba(11,46,24,.15);background:rgba(255,255,255,.78);text-align:center;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.foot p{font-size:.85rem;font-weight:700;line-height:1.55}
+.foot .brand{flex:none;padding:4px 14px;border-radius:99px;background:var(--deep);color:var(--gold);font-family:var(--display);font-weight:800;font-size:.78rem;letter-spacing:.02em}
+@media(min-width:640px){.foot{flex-direction:row;text-align:left}}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:24px;z-index:50;max-width:calc(100vw - 32px);padding:10px 20px;border-radius:99px;border:2px solid var(--deep);background:var(--gold);color:var(--deep);font-family:var(--display);font-weight:800;font-size:.9rem;box-shadow:var(--sticker);pointer-events:none;opacity:0;transform:translate(-50%,16px);transition:opacity .25s,transform .3s cubic-bezier(.22,1,.36,1)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="stage">
+  <section class="banner" aria-labelledby="title">
+    <div class="float" aria-hidden="true"><span class="f1">🎟️</span><span class="f2">🌳</span><span class="f3">⭐</span><span class="f4">🎉</span></div>
+
+    <div class="story" aria-hidden="true"><div class="bar"><i></i></div><div class="bar"><i></i></div><div class="bar"><i></i></div></div>
+
+    <div class="inner">
+      <div class="profile">
+        <div class="who">
+          <span class="avatar" aria-hidden="true">BH</span>
+          <div><b>Bishops Hull Hub</b><small>Village fundraiser</small></div>
+        </div>
+        <div class="pills">
+          <span class="pill"><span class="dot" aria-hidden="true"></span>Monthly draw</span>
+          <span class="pill dark"><span aria-hidden="true">🌳</span>Sensory Trail fund</span>
+        </div>
+      </div>
+
+      <div class="bento">
+        <div class="left">
+          <div>
+            <h1 id="title">100 Club <span class="tag">at the Hub</span></h1>
+            <p class="lead">Support our village and help make a difference!</p>
+          </div>
+
+          <div class="facts" aria-label="The 100 Club at a glance">
+            <span class="fact" style="--r:-2deg"><b>£2</b><span>a month</span></span>
+            <span class="fact gold" style="--r:1.5deg"><b>3</b><span>winners<br>every month</span></span>
+            <span class="fact leaf" style="--r:-1deg"><b>16+</b><span>over 16s<br>only</span></span>
+          </div>
+
+          <div class="caption">
+            <span class="vibe">So, what is it?</span>
+            <p>Join the Bishops Hull Hub 100 Club! For just <strong>£2 a month</strong> you’ll be entered into our <strong>monthly draw</strong>, with the chance to win great prizes.</p>
+            <p>A 100 Club is a simple, friendly way for a community to raise money. Members chip in a small amount each month, and every month <strong>3 winners</strong> are picked at random from a draw of tickets, and every ticket helps our village.</p>
+          </div>
+        </div>
+
+        <div class="right">
+          <div class="how">
+            <h2>How it works</h2>
+            <ol class="steps" role="list">
+              <li><span class="n" aria-hidden="true">1</span><div><h3>Join for £2 a month</h3><p>Get in touch to sign up. You need to be <strong>over 16</strong> to join.</p></div></li>
+              <li><span class="n" aria-hidden="true">2</span><div><h3>You’re in the draw</h3><p>Your £2 a month gets you a <strong>ticket</strong> in our monthly prize draw.</p></div></li>
+              <li><span class="n" aria-hidden="true">3</span><div><h3>3 winners every month</h3><p>Each month, <strong>3 tickets are drawn completely at random</strong> and the winners receive prizes.</p></div></li>
+              <li><span class="n" aria-hidden="true">4</span><div><h3>Your village wins too</h3><p>Your support helps raise funds for a <strong>Sensory Trail</strong> in our village.</p></div></li>
+            </ol>
+          </div>
+
+          <div class="cta">
+            <span class="lab">Join today!</span>
+            <a class="btn" href="mailto:bhhub100club@gmail.com?subject=Join%20the%20Bishops%20Hull%20Hub%20100%20Club&amp;body=Hello%2C%0A%0AI%20would%20like%20to%20join%20the%20Bishops%20Hull%20Hub%20100%20Club%20%28I%20am%20over%2016%29.%20Please%20let%20me%20know%20how%20to%20sign%20up.%0A%0AMy%20name%3A%20"><span aria-hidden="true">🎟️</span><span>Join the 100 Club</span></a>
+            <div class="mailrow">
+              <div>
+                <small>For further details, email</small>
+                <a class="mail" href="mailto:bhhub100club@gmail.com?subject=Bishops%20Hull%20Hub%20100%20Club%20enquiry">bhhub100club@gmail.com</a>
+              </div>
+              <button type="button" class="copy" id="copy" aria-label="Copy email address bhhub100club@gmail.com">Copy email</button>
+            </div>
+            <button type="button" class="share" id="share">Share the 100 Club <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </div>
+
+      <section class="trail" aria-labelledby="trail-h">
+        <div>
+          <span class="kick">Where your support goes</span>
+          <h2 id="trail-h">Help us raise funds for a Sensory Trail</h2>
+          <p>Your support will help raise funds for a Sensory Trail in our village. Every £2 a month brings it a little closer.</p>
+        </div>
+        <div class="signs" aria-hidden="true">
+          <span class="sign"><i>👂</i></span><span class="sign"><i>✋</i></span><span class="sign"><i>👁️</i></span><span class="sign"><i>🌱</i></span>
+        </div>
+      </section>
+
+      <div class="foot">
+        <p>Please share with local friends, neighbours, and family so we can raise even more for our village! 🙏💚</p>
+        <span class="brand">Bishops Hull Hub</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var EMAIL='bhhub100club@gmail.com';
+  var TEXT='Bishops Hull Hub 100 Club — just £2 a month gets you into our monthly prize draw, with 3 winners picked at random every month! Over 16s only. Your support helps raise funds for a Sensory Trail in our village. Email '+EMAIL;
+  var toast=document.getElementById('toast'),timer;
+
+  function show(m){
+    toast.textContent=m;toast.classList.add('show');
+    clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('show')},2800);
+  }
+  function fallbackCopy(t){
+    try{
+      var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');
+      a.style.cssText='position:fixed;top:-9999px;left:-9999px';
+      document.body.appendChild(a);a.select();a.setSelectionRange(0,t.length);
+      var ok=document.execCommand('copy');document.body.removeChild(a);return ok;
+    }catch(e){return false}
+  }
+  function copy(t){
+    if(navigator.clipboard&&window.isSecureContext){
+      return navigator.clipboard.writeText(t).then(function(){return true},function(){return fallbackCopy(t)});
+    }
+    return Promise.resolve(fallbackCopy(t));
+  }
+
+  document.getElementById('copy').addEventListener('click',function(){
+    copy(EMAIL).then(function(ok){show(ok?'Email copied ✅':'Email: '+EMAIL)});
+  });
+
+  document.getElementById('share').addEventListener('click',function(){
+    var url=location.href;
+    function viaClipboard(){
+      copy(TEXT+' '+url).then(function(ok){show(ok?'Details copied — paste to share ✅':'Please share with friends & neighbours 🙏💚')});
+    }
+    if(navigator.share){
+      navigator.share({title:'Bishops Hull Hub 100 Club',text:TEXT,url:url})
+        .then(function(){show('Thanks for sharing! 🙏💚')})
+        .catch(function(e){if(!e||e.name!=='AbortError')viaClipboard()});
+    }else viaClipboard();
+  });
+})();
+</script>
+</body>
+</html>
