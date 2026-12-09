@@ -102,12 +102,30 @@ async function createCheckout(req, res) {
   }
 }
 
+// The site's front door ("/") sends each visit to one of these banners, picked at
+// random, so different visitors see different campaigns. List a path twice to show
+// it twice as often. Every banner keeps its own link too, which is what people
+// get when they share it.
+const ROTATION = ['/youthclub/', '/100club/'];
+
+function rotate(req, res) {
+  const { search } = new URL(req.url, 'http://x'); // keep ?utm_... tags
+  const to = ROTATION[Math.floor(Math.random() * ROTATION.length)];
+  // no-store: stops browsers or caches pinning visitors to a single banner
+  send(res, 302, '', { Location: to + search, 'Cache-Control': 'no-store' });
+}
+
 function serveStatic(req, res) {
-  let urlPath = decodeURIComponent(new URL(req.url, 'http://x').pathname);
-  if (urlPath === '/christmas2026') return send(res, 301, '', { Location: '/christmas2026/' });
-  if (urlPath.endsWith('/')) urlPath += 'index.html';
-  const file = path.normalize(path.join(PUBLIC, urlPath));
+  const rawPath = new URL(req.url, 'http://x').pathname;
+  let urlPath;
+  try { urlPath = decodeURIComponent(rawPath); } catch { return send(res, 400, 'Bad request'); }
+  if (urlPath === '/') return rotate(req, res);
+  const hasSlash = urlPath.endsWith('/');
+  const file = path.normalize(path.join(PUBLIC, hasSlash ? urlPath + 'index.html' : urlPath));
   if (!file.startsWith(PUBLIC + path.sep)) return send(res, 403, 'Forbidden');
+  // "/youthclub" -> "/youthclub/" for any folder that has an index.html
+  if (!hasSlash && !path.extname(file) && fs.existsSync(path.join(file, 'index.html')))
+    return send(res, 301, '', { Location: '/' + rawPath.replace(/^\/+/, '') + '/' });
   fs.readFile(file, (err, buf) => {
     if (err) return send(res, 404, 'Not found');
     send(res, 200, buf, { 'Content-Type': TYPES[path.extname(file)] || 'application/octet-stream' });
@@ -115,8 +133,14 @@ function serveStatic(req, res) {
 }
 
 http.createServer((req, res) => {
-  if (req.method === 'GET' && req.url === '/api/config') return json(res, 200, { pricePence: TICKET_PRICE_PENCE, maxChildren: MAX_CHILDREN });
-  if (req.method === 'POST' && req.url === '/api/checkout') return createCheckout(req, res);
-  if (req.method === 'GET' || req.method === 'HEAD') return serveStatic(req, res);
-  send(res, 405, 'Method not allowed');
+  try {
+    if (req.method === 'GET' && req.url === '/api/config') return json(res, 200, { pricePence: TICKET_PRICE_PENCE, maxChildren: MAX_CHILDREN });
+    if (req.method === 'POST' && req.url === '/api/checkout') return createCheckout(req, res);
+    if (req.method === 'GET' || req.method === 'HEAD') return serveStatic(req, res);
+    send(res, 405, 'Method not allowed');
+  } catch (e) {
+    // a malformed URL must never take the whole site (and the Grotto checkout) down
+    console.error(e);
+    if (!res.headersSent) send(res, 400, 'Bad request');
+  }
 }).listen(PORT, () => console.log(`Bishops Hull Hub running on ${SITE_URL}`));
